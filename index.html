@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TypeHaath — Keyboard Speed Trainer</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app" id="app" tabindex="0">
+
+    <header class="topbar">
+      <div class="brand">Type<span>Haath</span></div>
+      <div class="tag">guest mode · no sign-up</div>
+      <div class="stats">
+        <div class="stat"><div id="wpmVal" class="statVal wpmColor">0</div><div class="statLabel">WPM</div></div>
+        <div class="stat"><div id="accVal" class="statVal accColor">100%</div><div class="statLabel">ACC</div></div>
+        <button id="soundToggle" class="soundBtn" title="Toggle sound">🔊</button>
+      </div>
+    </header>
+
+    <div id="levelBar" class="levelBar"></div>
+
+    <div id="promptBox" class="promptBox"></div>
+
+    <div id="practiceArea">
+      <div class="handsRow">
+        <svg id="leftHand" class="hand" viewBox="0 0 170 130"></svg>
+        <svg id="rightHand" class="hand hand-right" viewBox="0 0 170 130"></svg>
+      </div>
+      <div id="keyboard" class="keyboard"></div>
+      <p class="hint">Click here and start typing — the glowing key & finger show what's next</p>
+    </div>
+
+    <div id="resultBox" class="resultBox hidden">
+      <div id="resultTitle" class="resultTitle"></div>
+      <div class="resultStats">
+        <div class="bigStat"><div id="resWpm" class="bigStatVal wpmColor">0</div><div class="statLabel">WPM</div></div>
+        <div class="bigStat"><div id="resAcc" class="bigStatVal accColor">0%</div><div class="statLabel">Accuracy</div></div>
+      </div>
+      <div id="resGoal" class="resGoal"></div>
+      <div class="resultBtns">
+        <button id="retryBtn" class="btn btnRetry">Retry</button>
+        <button id="nextBtn" class="btn btnNext hidden">Next Level →</button>
+      </div>
+    </div>
+
+  </div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
